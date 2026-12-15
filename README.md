@@ -49,16 +49,16 @@ Estudiante de segundo curso del Grado en Ingeniería Informática en la Universi
 
 ## Proyectos
 
-<!-- Cuando tengas proyectos, usa este formato (una entrada por proyecto):
+### [CPU Scheduler Simulator](https://github.com/SergioLopezSoler/cpu-scheduler-simulator)
+Simulador en Python de algoritmos de planificación de CPU (FCFS, SJF no expropiativo y Round Robin). Muestra diagrama de Gantt y calcula tiempos de espera y retorno por proceso.  
+**Tecnologías:** Python
 
+<!-- Añade más proyectos con este formato:
 ### Nombre del proyecto
 Descripción breve (1-2 líneas): qué hace y qué problema resuelve.
-**Tecnologías:** Java, SQL, ...
+**Tecnologías:** ...
 [Ver repositorio](https://github.com/SergioLopezSoler/NOMBRE-REPO)
-
 -->
-
-> En actualización — próximamente se incorporarán proyectos académicos y personales.
 
 ## Formación
 
