@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-label="Banner de Sergio López Soler">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <rect width="1500" height="500" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Acentos geométricos sutiles -->
+  <circle cx="1180" cy="250" r="220" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.12"/>
+  <circle cx="1180" cy="250" r="160" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.10"/>
+  <circle cx="1180" cy="250" r="100" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.08"/>
+  <line x1="960" y1="250" x2="1400" y2="250" stroke="#58a6ff" stroke-width="1" opacity="0.10"/>
+  <line x1="1180" y1="30" x2="1180" y2="470" stroke="#58a6ff" stroke-width="1" opacity="0.10"/>
+  <circle cx="1180" cy="250" r="3" fill="#58a6ff" opacity="0.5"/>
+
+  <!-- Nodo decorativo izquierdo -->
+  <polyline points="80,420 160,340 260,360 340,280" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.18"/>
+  <circle cx="80" cy="420" r="3" fill="#58a6ff" opacity="0.25"/>
+  <circle cx="160" cy="340" r="3" fill="#58a6ff" opacity="0.25"/>
+  <circle cx="260" cy="360" r="3" fill="#58a6ff" opacity="0.25"/>
+  <circle cx="340" cy="280" r="3" fill="#58a6ff" opacity="0.25"/>
+
+  <!-- Línea de acento -->
+  <rect x="150" y="292" width="520" height="2" rx="1" fill="url(#accent)"/>
+
+  <!-- Texto principal -->
+  <text x="150" y="210" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#e6edf3" letter-spacing="1">Sergio López Soler</text>
+  <text x="150" y="270" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#8b949e" letter-spacing="0.5">Ingeniería Informática · Universidad de Almería</text>
+
+  <!-- Etiquetas -->
+  <rect x="150" y="330" rx="4" ry="4" width="170" height="34" fill="none" stroke="#30363d" stroke-width="1"/>
+  <text x="235" y="353" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#8b949e" text-anchor="middle">2.º curso</text>
+
+  <rect x="332" y="330" rx="4" ry="4" width="210" height="34" fill="none" stroke="#30363d" stroke-width="1"/>
+  <text x="437" y="353" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#8b949e" text-anchor="middle">Software &amp; Sistemas</text>
+</svg>
