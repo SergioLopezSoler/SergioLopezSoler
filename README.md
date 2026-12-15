@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-sergiolopezsoler.github.io-0d1117?style=flat&logo=githubpages&logoColor=white)](https://sergiolopezsoler.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sergio%20L%C3%B3pez%20Soler-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-l%C3%B3pez-soler-7a876226b/)
 [![Email](https://img.shields.io/badge/Email-lopezsolersergio%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:lopezsolersergio@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-sergioolpz7_-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/sergioolpz7_/)
+[![Instagram](https://img.shields.io/badge/Instagram-sergioolpz7-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/sergioolpz7_/)
 
 </div>
 
@@ -91,4 +91,4 @@ Incluye importación iCal opcional, seguimiento de asistencia y notas, planifica
 
 - LinkedIn: [sergio-lópez-soler](https://www.linkedin.com/in/sergio-l%C3%B3pez-soler-7a876226b/)
 - Email: [lopezsolersergio@gmail.com](mailto:lopezsolersergio@gmail.com)
-- Instagram: [sergioolpz7_](https://www.instagram.com/sergioolpz7_/)
+- Instagram: [sergioolpz7](https://www.instagram.com/sergioolpz7_/)
